@@ -1,0 +1,8 @@
+{
+  "name": "Remix: FpsStyleGameUI",
+  "description": "Imported from GitHub: dopecoinbased69-alt/FpsStyleGameUI",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

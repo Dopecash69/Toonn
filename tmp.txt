@@ -1,0 +1,12 @@
+      )}
+      {screen === "gameover" && <GameOverScreen onNavigate={setScreen} />}
+
+      <NavDots
+        current={screen}
+        onNavigate={setScreen}
+        isFullscreen={isFullscreen}
+        onToggleFullscreen={toggleFullscreen}
+      />
+    </div>
+  );
+}
